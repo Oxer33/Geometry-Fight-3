@@ -1,0 +1,16 @@
+# 🎮 Geometry Fight 3 - Dipendenze
+
+# Core
+pygame>=2.5.0
+numpy>=1.24.0
+
+# Audio
+pygame.mixer
+
+# Utilità
+structlog>=23.1.0
+
+# Sviluppo
+pytest>=7.4.0
+black>=23.7.0
+flake8>=6.0.0
